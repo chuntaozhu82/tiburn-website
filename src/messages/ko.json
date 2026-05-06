@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "홈",
+    "products": "제품",
+    "about": "회사 소개",
+    "contact": "문의하기",
+    "cart": "장바구니",
+    "admin": "관리자"
+  },
+  "hero": {
+    "title": "TIBURN",
+    "subtitle": "프리미엄 IP 라이선스 × e스포츠 주변기기 × 테크 소비재",
+    "tagline": "기술을 핵심에 · 라이선스를 방벽으로 · 글로벌 테크 디지털 브랜드",
+    "cta": "제품 보기"
+  },
+  "home": {
+    "brandStory": {
+      "title": "브랜드 스토리",
+      "subtitle": "WHO WE ARE",
+      "description": "TIBURN은 프리미엄 IP 라이선스 × e스포츠 주변기기 × 테크 소비재 전문 이노베이션 기업입니다. 기술을 핵심에, 라이선스를 방벽으로 삼아 글로벌 IP 라이선스 e스포츠 주변기기 업계의 리더가 되는 것을 목표로 합니다."
+    },
+    "series": {
+      "title": "제품 시리즈",
+      "subtitle": "PRODUCT SERIES"
+    },
+    "featured": {
+      "title": "인기 제품",
+      "subtitle": "BESTSELLERS"
+    },
+    "ip": {
+      "title": "라이선스 파트너",
+      "subtitle": "IP PARTNERS"
+    }
+  },
+  "products": {
+    "title": "제품 목록",
+    "subtitle": "ALL PRODUCTS",
+    "filter": "시리즈로 필터",
+    "all": "모든 제품",
+    "buyNow": "지금 구매",
+    "addToCart": "장바구니에 추가",
+    "specs": "사양",
+    "features": "특징",
+    "amazon": "Amazon에서 구매",
+    "tiktok": "TikTok에서 구매",
+    "regions": {
+      "us": "미국",
+      "jp": "일본",
+      "kr": "한국"
+    }
+  },
+  "cart": {
+    "title": "쇼핑카트",
+    "subtitle": "YOUR CART",
+    "empty": "장바구니가 비어있습니다",
+    "total": "합계",
+    "checkout": "결제",
+    "continue": "쇼핑 계속하기",
+    "remove": "삭제"
+  },
+  "checkout": {
+    "title": "결제",
+    "subtitle": "CHECKOUT",
+    "orderInfo": "주문 정보",
+    "customerInfo": "배송 정보",
+    "name": "이름",
+    "email": "이메일",
+    "phone": "전화번호",
+    "address": "주소",
+    "payment": "결제 방법",
+    "payNow": "지금 결제",
+    "processing": "처리 중..."
+  },
+  "about": {
+    "title": "회사 소개",
+    "subtitle": "ABOUT TIBURN",
+    "vision": "비전",
+    "mission": "미션",
+    "values": "핵심 가치"
+  },
+  "contact": {
+    "title": "문의하기",
+    "subtitle": "CONTACT US",
+    "business": "비즈니스 문의",
+    "email": "이메일",
+    "message": "메시지",
+    "send": "보내기"
+  },
+  "admin": {
+    "dashboard": "대시보드",
+    "products": "제품 관리",
+    "orders": "주문 관리",
+    "content": "콘텐츠 관리",
+    "logout": "로그아웃",
+    "login": "관리자 로그인",
+    "totalProducts": "총 제품 수",
+    "totalOrders": "총 주문 수",
+    "pendingOrders": "미처리 주문"
+  },
+  "footer": {
+    "copyright": "© 2026 TIBURN. All rights reserved.",
+    "privacy": "개인정보 처리방침",
+    "terms": "이용약관",
+    "shipping": "배송 안내"
+  }
+}

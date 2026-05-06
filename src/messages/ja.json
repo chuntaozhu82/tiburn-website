@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "products": "製品",
+    "about": "会社概要",
+    "contact": "お問い合わせ",
+    "cart": "カート",
+    "admin": "管理"
+  },
+  "hero": {
+    "title": "TIBURN",
+    "subtitle": "プレミアムIPライセンス × eスポーツ周辺機器 × テック消費財",
+    "tagline": "テクノロジーを核に · ライセンスを障壁に · グローバルテックブランドへ",
+    "cta": "製品を見る"
+  },
+  "home": {
+    "brandStory": {
+      "title": "ブランドストーリー",
+      "subtitle": "WHO WE ARE",
+      "description": "TIBURNは、プレミアムIPライセンス × eスポーツ周辺機器 × テック消費財の専門イノベーティブ企業です。テクノロジーを核に、ライセンスを障壁に、グローバルなテックデジタルブランドのリーダー企業を目指します。"
+    },
+    "series": {
+      "title": "製品シリーズ",
+      "subtitle": "PRODUCT SERIES"
+    },
+    "featured": {
+      "title": "人気商品",
+      "subtitle": "BESTSELLERS"
+    },
+    "ip": {
+      "title": "ライセンスパートナー",
+      "subtitle": "IP PARTNERS"
+    }
+  },
+  "products": {
+    "title": "製品一覧",
+    "subtitle": "ALL PRODUCTS",
+    "filter": "シリーズで絞り込む",
+    "all": "すべての製品",
+    "buyNow": "今すぐ購入",
+    "addToCart": "カートに追加",
+    "specs": "仕様",
+    "features": "特徴",
+    "amazon": "Amazon で購入",
+    "tiktok": "TikTok で購入",
+    "regions": {
+      "us": "アメリカ",
+      "jp": "日本",
+      "kr": "韓国"
+    }
+  },
+  "cart": {
+    "title": "ショッピングカート",
+    "subtitle": "YOUR CART",
+    "empty": "カートは空です",
+    "total": "合計",
+    "checkout": "お会計",
+    "continue": "ショッピングを続ける",
+    "remove": "削除"
+  },
+  "checkout": {
+    "title": "お会計",
+    "subtitle": "CHECKOUT",
+    "orderInfo": "注文情報",
+    "customerInfo": "配送先情報",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "phone": "電話番号",
+    "address": "住所",
+    "payment": "お支払い方法",
+    "payNow": "今すぐ支払う",
+    "processing": "処理中..."
+  },
+  "about": {
+    "title": "会社概要",
+    "subtitle": "ABOUT TIBURN",
+    "vision": "ビジョン",
+    "mission": "ミッション",
+    "values": "コアバリュー"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "CONTACT US",
+    "business": "ビジネスお問い合わせ",
+    "email": "メール",
+    "message": "メッセージ",
+    "send": "送信"
+  },
+  "admin": {
+    "dashboard": "ダッシュボード",
+    "products": "製品管理",
+    "orders": "注文管理",
+    "content": "コンテンツ管理",
+    "logout": "ログアウト",
+    "login": "管理者ログイン",
+    "totalProducts": "製品総数",
+    "totalOrders": "注文総数",
+    "pendingOrders": "未処理注文"
+  },
+  "footer": {
+    "copyright": "© 2026 TIBURN. All rights reserved.",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "shipping": "配送について"
+  }
+}

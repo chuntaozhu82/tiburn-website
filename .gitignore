@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temporary / scratch files
+lint2.txt
+tsc-output.txt
+tsc2.txt
+图片管理操作指南.md

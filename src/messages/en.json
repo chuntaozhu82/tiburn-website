@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "TIBURN",
+    "subtitle": "Premium IP Licensed × Esports Peripherals × Tech Consumer Products",
+    "tagline": "Technology at the core · Licensing as the moat · Global tech-digital brand",
+    "cta": "Explore Products"
+  },
+  "home": {
+    "brandStory": {
+      "title": "Brand Story",
+      "subtitle": "WHO WE ARE",
+      "description": "TIBURN is an innovative company specializing in premium IP licensed × esports peripherals × tech consumer products. With technology as our core and licensing as our moat, we are committed to becoming the global leader in IP co-branded esports peripherals."
+    },
+    "series": {
+      "title": "Product Series",
+      "subtitle": "PRODUCT SERIES"
+    },
+    "featured": {
+      "title": "Bestsellers",
+      "subtitle": "HOT PRODUCTS"
+    },
+    "ip": {
+      "title": "Licensed Partners",
+      "subtitle": "IP PARTNERS"
+    }
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "ALL PRODUCTS",
+    "filter": "Filter by Series",
+    "all": "All Products",
+    "buyNow": "Buy Now",
+    "addToCart": "Add to Cart",
+    "specs": "Specifications",
+    "features": "Features",
+    "amazon": "Buy on Amazon",
+    "tiktok": "Buy on TikTok",
+    "regions": {
+      "us": "United States",
+      "jp": "Japan",
+      "kr": "Korea"
+    }
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "subtitle": "YOUR CART",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "continue": "Continue Shopping",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "CHECKOUT",
+    "orderInfo": "Order Information",
+    "customerInfo": "Shipping Information",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "payment": "Payment Method",
+    "payNow": "Pay Now",
+    "processing": "Processing..."
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "ABOUT TIBURN",
+    "vision": "Vision",
+    "mission": "Mission",
+    "values": "Core Values"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "GET IN TOUCH",
+    "business": "Business Inquiry",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "content": "Content",
+    "logout": "Logout",
+    "login": "Admin Login",
+    "totalProducts": "Total Products",
+    "totalOrders": "Total Orders",
+    "pendingOrders": "Pending Orders"
+  },
+  "footer": {
+    "copyright": "© 2026 TIBURN. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "shipping": "Shipping Info"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "cart": "购物车",
+    "admin": "管理后台"
+  },
+  "hero": {
+    "title": "TIBURN",
+    "subtitle": "全球顶级IP授权 × 竞技周边科技消费品",
+    "tagline": "以科技为核心 · 以授权为壁垒 · 深耕全球化科技数码品牌",
+    "cta": "探索产品"
+  },
+  "home": {
+    "brandStory": {
+      "title": "品牌故事",
+      "subtitle": "WHO WE ARE",
+      "description": "钛搏（TIBURN）是一家专注于全球顶级IP授权 × 竞技周边 × 科技数码消费品的创新企业。我们以科技为核心，以授权为壁垒，深耕全球化科技数码品牌，致力于成为全球IP联名竞技周边行业领导者。"
+    },
+    "series": {
+      "title": "产品系列",
+      "subtitle": "PRODUCT SERIES"
+    },
+    "featured": {
+      "title": "热卖单品",
+      "subtitle": "BESTSELLERS"
+    },
+    "ip": {
+      "title": "授权合作伙伴",
+      "subtitle": "LICENSED PARTNERS"
+    }
+  },
+  "products": {
+    "title": "产品中心",
+    "subtitle": "ALL PRODUCTS",
+    "filter": "筛选系列",
+    "all": "全部产品",
+    "buyNow": "立即购买",
+    "addToCart": "加入购物车",
+    "specs": "技术规格",
+    "features": "产品特点",
+    "amazon": "在 Amazon 购买",
+    "tiktok": "在 TikTok 购买",
+    "regions": {
+      "us": "美国",
+      "jp": "日本",
+      "kr": "韩国"
+    }
+  },
+  "cart": {
+    "title": "购物车",
+    "subtitle": "YOUR CART",
+    "empty": "购物车是空的",
+    "total": "合计",
+    "checkout": "结算",
+    "continue": "继续购物",
+    "remove": "移除"
+  },
+  "checkout": {
+    "title": "结算",
+    "subtitle": "CHECKOUT",
+    "orderInfo": "订单信息",
+    "customerInfo": "收货信息",
+    "name": "姓名",
+    "email": "邮箱",
+    "phone": "电话",
+    "address": "地址",
+    "payment": "支付方式",
+    "payNow": "立即支付",
+    "processing": "处理中..."
+  },
+  "about": {
+    "title": "关于我们",
+    "subtitle": "ABOUT TIBURN",
+    "vision": "愿景",
+    "mission": "使命",
+    "values": "核心价值观"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "CONTACT US",
+    "business": "商务合作",
+    "email": "邮箱",
+    "message": "留言",
+    "send": "发送消息"
+  },
+  "admin": {
+    "dashboard": "数据看板",
+    "products": "产品管理",
+    "orders": "订单管理",
+    "content": "内容管理",
+    "logout": "退出登录",
+    "login": "管理员登录",
+    "totalProducts": "产品总数",
+    "totalOrders": "订单总数",
+    "pendingOrders": "待处理订单"
+  },
+  "footer": {
+    "copyright": "© 2026 TIBURN. All rights reserved.",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "shipping": "配送说明"
+  }
+}

@@ -1,0 +1,114 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Admin {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Series {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  translations SeriesTranslation[]
+  products    Product[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model SeriesTranslation {
+  id        String @id @default(cuid())
+  seriesId  String
+  locale    String // zh, en, ja, ko
+  name      String
+  description String?
+  series    Series @relation(fields: [seriesId], references: [id], onDelete: Cascade)
+
+  @@unique([seriesId, locale])
+}
+
+model Product {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  seriesId    String
+  series      Series    @relation(fields: [seriesId], references: [id])
+  price       Float
+  images      String    // JSON array of image URLs
+  specs       String    // JSON object
+  amazonLinks String    // JSON: {us, jp, kr, cn}
+  tiktokLink  String?
+  featured    Boolean   @default(false)
+  published   Boolean   @default(true)
+  translations ProductTranslation[]
+  orderItems  OrderItem[]
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model ProductTranslation {
+  id          String  @id @default(cuid())
+  productId   String
+  locale      String // zh, en, ja, ko
+  name        String
+  tagline     String?
+  description String?
+  features    String? // JSON array
+  product     Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([productId, locale])
+}
+
+model Order {
+  id           String      @id @default(cuid())
+  orderNumber  String      @unique
+  status       String      @default("pending") // pending, paid, shipped, completed, cancelled
+  total        Float
+  items        String      // JSON array of order items
+  customerInfo String      // JSON object: name, email, address, phone
+  paymentIntent String?    // Stripe payment intent ID
+  orderItems   OrderItem[]
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+}
+
+model OrderItem {
+  id        String  @id @default(cuid())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id])
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  quantity  Int
+  price     Float
+}
+
+model ContentBlock {
+  id        String   @id @default(cuid())
+  key       String   // e.g. "home-hero-title", "about-intro"
+  locale    String   // zh, en, ja, ko
+  content   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([key, locale])
+}
+
+model Banner {
+  id        String   @id @default(cuid())
+  key       String   // e.g. "home-hero", "product-banner"
+  imageUrl  String
+  linkUrl   String?
+  locale    String
+  order     Int      @default(0)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
